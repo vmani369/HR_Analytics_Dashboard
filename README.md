@@ -33,4 +33,4 @@ The dashboard helps organizations understand workforce trends and improve employ
 
 ---
 ## Dashboard Preview
-![HR Dashboard](Dashboard/HR_Dashboard_Screenshot.png)
+![HR Dashboard](HR%20Dashboard.png)
